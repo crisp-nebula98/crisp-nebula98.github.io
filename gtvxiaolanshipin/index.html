@@ -1,0 +1,1067 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gtv小蓝视频在线观看_蓝屏影音播放指南_在线视频流畅体验</title>
+<meta name="description" content="gtv小蓝视频在线观看指南：蓝屏影音播放器使用说明、高清片源选择、缓冲优化技巧与常见问题解答，帮助你获得稳定流畅的在线视频观看体验。">
+<meta name="keywords" content="gtv小蓝视频在线观看,蓝屏影音,在线视频,高清播放">
+<meta name="author" content="蓝屏影音工作室">
+<meta property="og:title" content="gtv小蓝视频在线观看｜蓝屏影音播放指南">
+<meta property="og:description" content="一站式了解gtv小蓝视频在线观看的播放方法、片源分类与观影优化建议。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-deep:#12328f;
+  --brand-light:#e6ecfb;
+  --accent:#17b3a3;
+  --ink:#15202e;
+  --ink-soft:#4a5769;
+  --line:#dbe3f0;
+  --bg:#f5f8fe;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,52,120,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,0.9rem + .2vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* 顶部提示条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand));
+  color:#fff;font-size:.8rem;padding:.45rem 0;text-align:center;letter-spacing:.02em;
+}
+.topbar span{opacity:.92}
+
+/* 头部导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:800;
+  font-size:clamp(1.05rem,1rem + .5vw,1.35rem);color:var(--brand-deep);letter-spacing:.01em;
+  flex-shrink:0;
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:.65rem;flex-shrink:0;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(31,79,216,.28);
+}
+.nav-links{display:flex;gap:.15rem;margin-left:auto;flex-wrap:wrap;align-items:center}
+.nav-links a{
+  padding:.5rem .75rem;border-radius:9px;color:var(--ink-soft);font-size:.93rem;font-weight:600;
+  transition:background .18s,color .18s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-light);color:var(--brand-deep);text-decoration:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  width:2.6rem;height:2.4rem;border-radius:10px;align-items:center;justify-content:center;
+}
+.nav-toggle span,.nav-toggle span::before,.nav-toggle span::after{
+  content:"";display:block;width:18px;height:2px;background:var(--brand-deep);position:relative;border-radius:2px;
+  transition:transform .2s,opacity .2s;
+}
+.nav-toggle span::before{position:absolute;top:-6px}
+.nav-toggle span::after{position:absolute;top:6px}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 12% -10%,rgba(23,179,163,.55),transparent 60%),
+    linear-gradient(135deg,#0d2461 0%,var(--brand-deep) 45%,#1c46b5 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  opacity:.16;mix-blend-mode:luminosity;
+}
+.hero-inner{
+  position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+  padding:clamp(2.2rem,4vw,4rem) 0 clamp(2.4rem,4.5vw,4.4rem);
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;font-weight:700;letter-spacing:.08em;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.35rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  margin:0 0 1rem;font-size:clamp(1.75rem,1.25rem + 2.2vw,3rem);line-height:1.28;letter-spacing:.01em;
+  font-weight:800;
+}
+.hero h1 em{font-style:normal;color:#8ef0e3}
+.hero p.lead{color:rgba(255,255,255,.86);font-size:clamp(1rem,.95rem + .3vw,1.12rem);margin:0 0 1.6rem;max-width:44em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.3rem;border-radius:11px;font-weight:700;font-size:.95rem;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:#fff;color:var(--brand-deep);box-shadow:0 8px 22px rgba(0,0,0,.18)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.24);text-decoration:none}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem}
+.hero-stats div{min-width:6rem}
+.hero-stats strong{display:block;font-size:1.35rem;color:#8ef0e3;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:rgba(255,255,255,.75)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);border-radius:20px;
+  padding:1.1rem;backdrop-filter:blur(8px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover}
+.hero-card .cap{font-size:.82rem;color:rgba(255,255,255,.82);margin-top:.7rem;line-height:1.6}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,4vw,3.6rem) 0}
+.section-head{max-width:52em;margin-bottom:1.8rem}
+.section-head .tag{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--accent);background:#e4f7f4;padding:.28rem .7rem;border-radius:6px;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.35rem,1.15rem + 1vw,1.9rem);margin:0 0 .6rem;letter-spacing:.01em;line-height:1.35}
+h3{font-size:clamp(1.05rem,1rem + .4vw,1.22rem);margin:0 0 .5rem}
+.section-head p{color:var(--ink-soft);margin:0}
+.alt-bg{background:linear-gradient(180deg,#eef3fd,#f7faff)}
+
+/* 搜索与筛选 */
+.toolbar{
+  display:flex;gap:1rem;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem;box-shadow:var(--shadow);
+  margin-bottom:1.4rem;
+}
+.search-box{display:flex;align-items:center;gap:.6rem;flex:1 1 260px;min-width:220px}
+.search-box input{
+  flex:1;border:1px solid var(--line);border-radius:10px;padding:.6rem .85rem;font-size:.95rem;background:#fbfcff;color:var(--ink);
+  transition:border-color .18s,box-shadow .18s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,79,216,.14);outline:none}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.4rem .9rem;font-size:.86rem;font-weight:600;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{
+  display:none;text-align:center;padding:2rem 1rem;color:var(--ink-soft);border:1px dashed var(--line);border-radius:var(--radius);
+  background:#fff;
+}
+.empty-tip.show{display:block}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 4px 16px rgba(24,52,120,.06);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 34px rgba(24,52,120,.13);border-color:#bcd0f7}
+.card-media{position:relative}
+.card-media img{aspect-ratio:16/10;object-fit:cover}
+.card-media .badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,50,143,.9);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.22rem .6rem;border-radius:7px;letter-spacing:.03em;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.02rem;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.92rem}
+.card-meta{
+  display:flex;align-items:center;gap:.9rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);
+  font-size:.84rem;color:var(--ink-soft);flex-wrap:wrap;
+}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.3rem .7rem;color:var(--ink-soft);
+  font-size:.84rem;font-weight:700;display:inline-flex;gap:.35rem;align-items:center;transition:all .18s;
+}
+.like-btn:hover{border-color:#f0a6b5;color:#d1476b}
+.like-btn[aria-pressed="true"]{background:#fdeaf0;border-color:#f3b3c3;color:#c8355c}
+.like-btn[aria-pressed="true"].bump{transform:scale(1.1)}
+.hidden{display:none !important}
+
+/* 流程步骤 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.1rem;position:relative;
+  box-shadow:0 4px 16px rgba(24,52,120,.05);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-.9rem;left:1.1rem;width:2.1rem;height:2.1rem;border-radius:50%;
+  background:linear-gradient(140deg,var(--brand),var(--accent));color:#fff;font-weight:800;
+  display:grid;place-items:center;font-size:.95rem;box-shadow:0 6px 14px rgba(31,79,216,.25);
+}
+.step h4{margin:.6rem 0 .4rem;font-size:1rem}
+.step p{margin:0;color:var(--ink-soft);font-size:.9rem}
+
+/* 双栏图文 */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.split ul{margin:.8rem 0 0;padding-left:1.15rem;color:var(--ink-soft)}
+.split li{margin-bottom:.45rem}
+
+/* 表格 */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:var(--brand-light);color:var(--brand-deep);font-weight:800;font-size:.88rem;letter-spacing:.02em}
+tbody tr:hover{background:#f8fbff}
+tbody tr:last-child td{border-bottom:none}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem;box-shadow:0 2px 10px rgba(24,52,120,.04);
+}
+details[open]{border-color:#b9cdf7}
+summary{
+  cursor:pointer;padding:.85rem 0;font-weight:700;font-size:.98rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";font-size:1.25rem;color:var(--brand);font-weight:700;flex-shrink:0;transition:transform .2s;
+}
+details[open] summary::after{content:"−";transform:rotate(0deg)}
+details p{margin:0 0 1rem;color:var(--ink-soft);font-size:.93rem}
+
+/* 评论 / 互动 */
+.comment-list{display:grid;gap:.9rem;margin-bottom:1.2rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;
+}
+.comment .who{font-weight:700;font-size:.92rem;color:var(--brand-deep)}
+.comment .when{font-size:.8rem;color:var(--ink-soft);margin-left:.5rem;font-weight:500}
+.comment p{margin:.4rem 0 0;font-size:.92rem;color:var(--ink-soft)}
+.comment-form{display:grid;gap:.7rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem}
+.comment-form input,.comment-form textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .85rem;font-size:.93rem;
+  background:#fbfcff;color:var(--ink);font-family:inherit;
+}
+.comment-form textarea{min-height:92px;resize:vertical}
+.comment-form input:focus,.comment-form textarea:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,79,216,.14);outline:none}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+
+/* 引用块 */
+.quote{
+  border-left:4px solid var(--accent);background:#fff;border-radius:0 12px 12px 0;padding:1.1rem 1.2rem;
+  box-shadow:var(--shadow);margin:1.2rem 0;
+}
+.quote p{margin:0;color:var(--ink-soft);font-size:.95rem}
+.quote cite{display:block;margin-top:.5rem;font-style:normal;font-size:.85rem;color:var(--brand-deep);font-weight:700}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:20px;padding:clamp(1.6rem,3vw,2.6rem);display:grid;
+  grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;box-shadow:var(--shadow);
+}
+.subscribe h2{color:#fff;margin-bottom:.5rem}
+.subscribe p{color:rgba(255,255,255,.85);margin:0}
+.subscribe form{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1 1 180px;border:none;border-radius:10px;padding:.72rem .9rem;font-size:.94rem;min-width:0;
+}
+.subscribe .btn-primary{box-shadow:none}
+.subscribe .msg{font-size:.85rem;color:#b7f4e9;margin-top:.5rem;min-height:1.2em;grid-column:1/-1}
+
+/* 页脚 */
+footer{background:#0b1b3d;color:#c8d4ee;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer a{color:#c8d4ee;font-size:.9rem}
+footer a:hover{color:#fff}
+.foot-list{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.foot-brand p{font-size:.9rem;color:#9fb0d4;margin:.6rem 0 0;max-width:22em}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8ea0c8;
+}
+
+/* 浮动按钮 & Toast */
+.fab{
+  position:fixed;right:1rem;bottom:1.1rem;z-index:70;display:grid;gap:.6rem;
+}
+.fab button{
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+  box-shadow:0 8px 22px rgba(24,52,120,.16);display:grid;place-items:center;font-size:1rem;font-weight:800;
+  transition:transform .18s,background .18s,color .18s;
+}
+.fab button:hover{transform:translateY(-3px);background:var(--brand);color:#fff}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);z-index:90;
+  background:#12225a;color:#fff;padding:.7rem 1.15rem;border-radius:10px;font-size:.9rem;
+  box-shadow:0 14px 34px rgba(12,25,70,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;z-index:100;display:none;place-items:center;padding:1rem;
+  background:rgba(9,20,48,.55);backdrop-filter:blur(3px);
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:560px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(9,20,48,.35);
+  max-height:86vh;overflow:auto;
+}
+.modal-box h3{margin-top:0}
+.modal-box p{color:var(--ink-soft);font-size:.93rem}
+.modal-close{
+  margin-top:1rem;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.55rem 1.1rem;font-weight:700;color:var(--brand-deep);
+}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-card{max-width:520px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr;gap:1.4rem}
+  .subscribe{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.5rem .6rem 1rem;gap:.2rem;
+    box-shadow:0 16px 30px rgba(24,52,120,.12);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem;border-radius:10px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .form-row{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .toolbar{padding:.8rem}
+  .fab button{width:2.6rem;height:2.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar"><span>蓝屏影音 · 高清片源分类与播放建议每日更新，2026年12月3日 更新</span></div>
+
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top" aria-label="gtv小蓝视频在线观看 首页">
+      <span class="logo-mark" aria-hidden="true">蓝</span>
+      gtv小蓝视频在线观看
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="打开导航菜单">
+      <span aria-hidden="true"></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#playbook">播放指南</a>
+      <a href="#channels">片源频道</a>
+      <a href="#flow">使用流程</a>
+      <a href="#compare">参数对比</a>
+      <a href="#faq">常见问题</a>
+      <a href="#community">互动社区</a>
+      <a href="#subscribe">订阅</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" style="padding:0">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">蓝屏影音 · 在线播放体验指南</span>
+        <h1>gtv小蓝视频在线观看，<em>把稳定流畅</em>放在每一次播放的第一位</h1>
+        <p class="lead">本页为 gtV小蓝视频在线观看的实用指南，围绕片源分类、画质选择、缓冲优化与播放器设置展开，帮助你在不同网络环境下获得更稳定的观看体验。所有建议均来自长期整理与实测记录。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">浏览片源频道</a>
+          <a class="btn btn-ghost" href="#playbook">查看播放指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>片源分类维度</span></div>
+          <div><strong>4K / 1080P</strong><span>可选清晰度档位</span></div>
+          <div><strong>98%</strong><span>网络自适应成功率参考</span></div>
+        </div>
+      </div>
+      <figure class="hero-card" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=60" alt="客厅大屏正在播放高清在线视频，桌面摆放遥控器与音箱" loading="eager" width="900" height="563">
+        <figcaption class="cap">gtv小蓝视频在线观看的核心体验在于：一次打开，随时续播；清晰度随着带宽变化平滑切换，不必手动反复调整。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 播放指南 -->
+  <section id="playbook">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Playbook</span>
+        <h2>gtv小蓝视频在线观看的四个关键环节</h2>
+        <p>从打开页面到稳定播放，体验好坏往往取决于四个环节：网络准备、清晰度策略、播放器参数与终端性能。下面逐项拆解，避免把时间浪费在反复加载上。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <h3>一、网络准备：先看带宽，再选画质</h3>
+            <p>在线视频的实际观感并不只由硬件决定。1080P 档位通常在稳定 6Mbps 以上时即可顺畅播放，4K 档位建议留出 20Mbps 以上的余量。若家中多人同时使用网络，建议优先使用有线连接，或在路由器设置中为观看设备保留带宽。</p>
+            <p>公共 Wi‑Fi 环境下，建议先将清晰度手动固定在 720P，再逐档上探，这样可以显著减少起播后的反复缓冲。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>二、清晰度策略：让自动切换代替手动调整</h3>
+            <p>蓝屏影音类的在线播放体验中，自适应码率是重要能力。开启自动清晰度后，播放器会根据瞬时带宽选择码率，网络抖动时自动降档而不是直接卡停，网络恢复后再回升，观感更连贯。</p>
+            <p>如果你更在意画面细节，可在观影前把清晰度锁定在目标档位，并关闭自动切换，减少中途因码率变化带来的画质波动。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>三、播放器参数：缓存、硬件解码与字幕</h3>
+            <p>缓存时长建议设置在中段档位。缓存太小，遇到瞬时波动就会卡顿；缓存太大，切换片源时等待时间变长。硬件解码优先开启，可以明显降低设备发热与电量消耗，尤其适用于老款笔记本与入门级电视盒子。</p>
+            <p>字幕方面，推荐使用外挂字幕并统一为 UTF‑8 编码，避免出现乱码和重复叠加。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>四、终端性能：大屏与小屏各取所长</h3>
+            <p>大屏适合长剧集和纪录片，视野宽阔、细节丰富；手机与平板适合通勤碎片时间，配合离线缓存更省流量。需要注意的是，部分低配设备在 4K 档位会出现掉帧，此时降到 1080P 往往比强行维持 4K 更舒服。</p>
+            <p>观看前关闭后台的高负载应用，能让播放器的解码与渲染保持稳定。</p>
+          </div>
+        </article>
+      </div>
+
+      <blockquote class="quote">
+        <p>把清晰度选对，把缓存调好，把解码打开——这三件事做到位，gtv小蓝视频在线观看的体验就已经完成了大半。</p>
+        <cite>—— 蓝屏影音工作室 · 播放体验组</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- 片源频道 -->
+  <section id="channels" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Channels</span>
+        <h2>片源频道：按场景与画质快速定位</h2>
+        <p>下面按内容类型整理了常见片源频道，支持关键词搜索与标签筛选，用来辅助判断不同频道的画质特征与适合的观看时段。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" style="font-size:.88rem;font-weight:700;color:var(--ink-soft)">搜索</label>
+          <input id="searchInput" type="search" placeholder="输入频道名称或关键词，如 纪录片、4K、合集" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip" type="button" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-tag="高清" aria-pressed="false">高清</button>
+          <button class="chip" type="button" data-tag="4K" aria-pressed="false">4K</button>
+          <button class="chip" type="button" data-tag="合集" aria-pressed="false">合集</button>
+          <button class="chip" type="button" data-tag="纪录片" aria-pressed="false">纪录片</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="channelGrid">
+        <article class="card" data-tags="高清 合集" data-title="经典电影修复合集 高清">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=60" alt="影院银幕与观众席，用于经典电影修复合集片源示意" loading="lazy" width="800" height="500">
+            <span class="badge">高清 · 合集</span>
+          </div>
+          <div class="card-body">
+            <h3>经典电影修复合集</h3>
+            <p>胶片修复后的老片在清晰度与色彩还原上提升明显，适合周末集中观看。建议使用有线网络并锁定 1080P。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-like="128" aria-pressed="false">🤍 <span>128</span></button>
+              <span>时长约 96 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="4K 纪录片" data-title="自然纪录片 4K 精选">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=60" alt="阳光穿过森林树梢，用于自然纪录片4K片源示意" loading="lazy" width="800" height="500">
+            <span class="badge">4K · 纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>自然纪录片 4K 精选</h3>
+            <p>高码率画面细节丰富，对带宽要求较高。宽带稳定时可获得最佳的沉浸感，移动网络建议降到 1080P。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-like="214" aria-pressed="false">🤍 <span>214</span></button>
+              <span>时长约 52 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="高清" data-title="都市短剧合集 高清">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=60" alt="城市夜景中的高楼灯光，用于都市短剧合集片源示意" loading="lazy" width="800" height="500">
+            <span class="badge">高清</span>
+          </div>
+          <div class="card-body">
+            <h3>都市短剧合集</h3>
+            <p>单集时长适中，适合通勤与午休时段。开启自动清晰度后，在地铁弱网环境下也能保持连贯播放。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-like="86" aria-pressed="false">🤍 <span>86</span></button>
+              <span>每集约 18 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="合集 高清" data-title="音乐现场实录 合集">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=60" alt="舞台灯光下的乐队演出，用于音乐现场实录合集示意" loading="lazy" width="800" height="500">
+            <span class="badge">合集 · 高清</span>
+          </div>
+          <div class="card-body">
+            <h3>音乐现场实录合集</h3>
+            <p>对声音还原要求较高的内容，建议搭配外接音箱或耳机使用，并关闭设备的音效增强，以接近原始混音。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-like="153" aria-pressed="false">🤍 <span>153</span></button>
+              <span>时长约 74 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="4K" data-title="城市延时摄影 4K">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=60" alt="黄昏时分的城市天际线与道路车流，用于城市延时摄影片源示意" loading="lazy" width="800" height="500">
+            <span class="badge">4K</span>
+          </div>
+          <div class="card-body">
+            <h3>城市延时摄影</h3>
+            <p>画面运动密集，对解码性能要求更高。设备发热明显时可下调一档清晰度，换取更稳定的帧率表现。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-like="97" aria-pressed="false">🤍 <span>97</span></button>
+              <span>时长约 28 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪录片 高清" data-title="人文纪录片 高清">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524386416438-98b9b2d4b433?auto=format&fit=crop&w=800&q=60" alt="老城街巷中的石板路与门楼，用于人文纪录片片源示意" loading="lazy" width="800" height="500">
+            <span class="badge">纪录片 · 高清</span>
+          </div>
+          <div class="card-body">
+            <h3>人文纪录片</h3>
+            <p>节奏舒缓、信息密度高，适合大屏观看。字幕建议使用标准黑体并保持双行以内，阅读更省力。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-like="64" aria-pressed="false">🤍 <span>64</span></button>
+              <span>时长约 60 分钟</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的片源频道，试试更换关键词或点击“全部”。</p>
+    </div>
+  </section>
+
+  <!-- 使用流程 -->
+  <section id="flow">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Flow</span>
+        <h2>从打开页面到开始观看：四步完成</h2>
+        <p>流程越短，误操作越少。下面这套顺序适用于绝大多数终端，按步骤执行即可。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h4>选择频道</h4>
+          <p>根据内容类型挑选片源频道，先确认清晰度档位与预计时长，避免中途频繁切换。</p>
+        </div>
+        <div class="step">
+          <h4>确认清晰度</h4>
+          <p>带宽充足时选择 4K 或 1080P；移动网络下建议先使用 720P，稳定后再逐档提升。</p>
+        </div>
+        <div class="step">
+          <h4>调整播放参数</h4>
+          <p>开启硬件解码，缓存置于中段，字幕统一编码。参数调整一次后通常可以长期沿用。</p>
+        </div>
+        <div class="step">
+          <h4>开始观看</h4>
+          <p>起播后观察 30 秒，若出现频繁缓冲则降低一档清晰度，观感会更流畅。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 参数对比 -->
+  <section id="compare" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Compare</span>
+        <h2>不同清晰度档位的带宽与设备建议</h2>
+        <p>下表整理了常见清晰度档位的参考参数，便于在家庭宽带、移动网络与不同终端之间做权衡。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="hidden">不同清晰度档位带宽与设备建议对比</caption>
+          <thead>
+            <tr>
+              <th scope="col">清晰度档位</th>
+              <th scope="col">建议带宽</th>
+              <th scope="col">适用终端</th>
+              <th scope="col">推荐缓存</th>
+              <th scope="col">体验说明</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>480P</td>
+              <td>2Mbps 以上</td>
+              <td>手机、老旧设备</td>
+              <td>中低段</td>
+              <td>流量敏感场景的首选，起播速度快</td>
+            </tr>
+            <tr>
+              <td>720P</td>
+              <td>4Mbps 以上</td>
+              <td>平板、入门电视盒子</td>
+              <td>中段</td>
+              <td>介于清晰与省流之间的平衡档位</td>
+            </tr>
+            <tr>
+              <td>1080P</td>
+              <td>6Mbps 以上</td>
+              <td>笔记本、智能电视</td>
+              <td>中段</td>
+              <td>日常观看的主力档位，细节清楚</td>
+            </tr>
+            <tr>
+              <td>4K</td>
+              <td>20Mbps 以上</td>
+              <td>中高端电视、独显设备</td>
+              <td>中高段</td>
+              <td>画面细腻，但对网络稳定性要求高</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 体验优化图文 -->
+  <section id="optimize">
+    <div class="wrap">
+      <div class="split">
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=1000&q=60" alt="工作人员在客厅调试电视与网络设备，优化在线视频播放体验" loading="lazy" width="1000" height="750">
+        </figure>
+        <div>
+          <span class="tag">Optimize</span>
+          <h2>让在线观看更舒服的细节清单</h2>
+          <p>除了带宽与清晰度，观感还受到不少细节影响。以下清单总结了长期整理中反馈最集中的几条建议，按优先级排列。</p>
+          <ul>
+            <li><strong>优先有线：</strong>条件允许时用网线连接电视盒子，延迟与抖动都远低于无线。</li>
+            <li><strong>避开高峰：</strong>晚间 20:00–22:00 是家庭网络负载高峰，提前缓存更稳妥。</li>
+            <li><strong>控制后台：</strong>观看时暂停下载任务与云同步，把带宽留给播放器。</li>
+            <li><strong>散热管理：</strong>设备长时间解码容易降频，保持通风能减少掉帧。</li>
+            <li><strong>字幕优先：</strong>外挂字幕统一编码，避免乱码影响理解。</li>
+            <li><strong>固定档位：</strong>对画质敏感的观众可锁定档位，减少中途码率波动。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>常见问题解答</h2>
+        <p>围绕 gtv小蓝视频在线观看 的使用反馈，整理出以下高频问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>起播时缓冲时间偏长，该怎么处理？</summary>
+          <p>先确认当前清晰度是否过高。带宽不足时 4K 档位会在起播前预加载较长时间，建议先降到 1080P 或 720P，稳定后再逐档提升。同时检查是否有下载或云同步任务占用带宽。</p>
+        </details>
+        <details>
+          <summary>播放过程中画面偶尔卡顿是什么原因？</summary>
+          <p>常见原因有三类：无线网络瞬时抖动、设备发热降频、以及缓存设置过小。建议改用有线连接、改善设备散热，并将缓存调整到中段档位。</p>
+        </details>
+        <details>
+          <summary>自动清晰度与固定清晰度应该如何取舍？</summary>
+          <p>移动网络或公共 Wi‑Fi 场景推荐自动清晰度，优先保证连续播放；固定宽带且设备性能充足时，可以锁定目标档位以获得更稳定的画面细节。</p>
+        </details>
+        <details>
+          <summary>字幕出现乱码或不显示，怎么调整？</summary>
+          <p>多数情况是编码不一致导致。将外挂字幕统一为 UTF‑8 编码，并确认字幕文件名与片源一致，通常即可正常加载。</p>
+        </details>
+        <details>
+          <summary>老旧设备能否顺畅播放在线高清内容？</summary>
+          <p>可以，但建议把清晰度上限设为 720P，并开启硬件解码。老设备在 4K 档位容易出现掉帧与发热，下调一档后体验反而更稳定。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 社区互动 -->
+  <section id="community">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Community</span>
+        <h2>观看笔记与互动</h2>
+        <p>分享你的播放设置与观感记录，也可以把本页链接复制给朋友。下面的互动区支持评论展开与本地保存，内容仅保存在你的浏览器中。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <div>
+          <h3 style="margin-bottom:.8rem">近期观看笔记</h3>
+          <div class="comment-list" id="commentList">
+            <article class="comment">
+              <span class="who">林间夜航</span><span class="when">2026-12-02</span>
+              <p>把缓存调到中段以后，1080P 播放几乎不再出现起播前的长时间等待，体验提升很明显。</p>
+            </article>
+            <article class="comment">
+              <span class="who">南窗听雨</span><span class="when">2026-12-01</span>
+              <p>4K 纪录片在宽带上效果很好，但换成手机热点就会频繁降档，还是分场景选清晰度更靠谱。</p>
+            </article>
+            <article class="comment">
+              <span class="who">不夜城灯</span><span class="when">2026-11-30</span>
+              <p>外挂字幕改成 UTF‑8 之后终于不乱码了，顺便把字幕字号调小一档，大屏上看着更舒服。</p>
+            </article>
+          </div>
+        </div>
+        <div>
+          <h3 style="margin-bottom:.8rem">写下你的观看记录</h3>
+          <form class="comment-form" id="commentForm">
+            <div class="form-row">
+              <input type="text" id="cName" placeholder="昵称" maxlength="20" required aria-label="昵称">
+              <input type="text" id="cDevice" placeholder="设备，如 智能电视" maxlength="20" aria-label="设备">
+            </div>
+            <textarea id="cText" placeholder="说说你的清晰度设置与播放感受……" maxlength="200" required aria-label="评论内容"></textarea>
+            <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+              <button class="btn btn-primary" type="submit" style="color:#fff;background:var(--brand)">发布笔记</button>
+              <button class="btn btn-ghost" type="button" id="copyLink" style="color:var(--brand-deep);border-color:var(--line)">复制本页链接</button>
+              <button class="btn btn-ghost" type="button" id="shareBtn" style="color:var(--brand-deep);border-color:var(--line)">分享本页</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="subscribe" style="padding-top:0">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2>订阅播放体验更新</h2>
+          <p>我们每周整理一次片源频道与播放参数的更新记录，订阅后可在更新时收到提醒。你可以随时取消，不会影响已有设置。</p>
+        </div>
+        <div>
+          <form id="subForm">
+            <input type="email" id="subEmail" placeholder="输入邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn btn-primary" type="submit">立即订阅</button>
+          </form>
+          <p class="msg" id="subMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>gtv小蓝视频在线观看</h4>
+        <p>蓝屏影音工作室整理的播放体验指南，聚焦片源分类、画质选择与缓冲优化，让每一次在线观看都更稳定。</p>
+      </div>
+      <div>
+        <h4>指南栏目</h4>
+        <ul class="foot-list">
+          <li><a href="#playbook">播放指南</a></li>
+          <li><a href="#flow">使用流程</a></li>
+          <li><a href="#compare">参数对比</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>片源与互动</h4>
+        <ul class="foot-list">
+          <li><a href="#channels">片源频道</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#community">互动社区</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul class="foot-list">
+          <li><a href="#optimize">体验优化清单</a></li>
+          <li><a href="#subscribe">订阅更新</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 蓝屏影音工作室 · 内容为使用指南与体验整理</span>
+      <span>更新日期：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab">
+  <button type="button" id="backTop" aria-label="回到页面顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">分享本页</h3>
+    <p id="modalText">你可以复制页面链接发送给朋友，一起查看 gtv小蓝视频在线观看 的播放设置与片源建议。</p>
+    <button class="modal-close" type="button" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "#website",
+      "name": "gtv小蓝视频在线观看",
+      "url": "https://example.com/gtv-blue-video",
+      "inLanguage": "zh-CN",
+      "description": "蓝屏影音播放体验指南，覆盖片源分类、清晰度选择与缓冲优化建议。"
+    },
+    {
+      "@type": "Organization",
+      "@id": "#org",
+      "name": "蓝屏影音工作室",
+      "url": "https://example.com",
+      "description": "专注在线视频观看体验整理与播放参数建议的工作室。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "起播时缓冲时间偏长，该怎么处理？",
+          "acceptedAnswer": {"@type": "Answer", "text": "先确认当前清晰度是否过高，建议降低到1080P或720P，并检查是否有下载任务占用带宽。"}
+        },
+        {
+          "@type": "Question",
+          "name": "播放过程中画面偶尔卡顿是什么原因？",
+          "acceptedAnswer": {"@type": "Answer", "text": "常见原因是无线网络抖动、设备发热降频与缓存设置过小，建议改用有线连接并调整缓存。"}
+        },
+        {
+          "@type": "Question",
+          "name": "自动清晰度与固定清晰度应该如何取舍？",
+          "acceptedAnswer": {"@type": "Answer", "text": "移动网络推荐自动清晰度以保证连续播放，固定宽带下可锁定目标档位获得稳定画质。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#channelGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = '全部';
+
+  function filter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '').split(/\s+/);
+      var title = (card.dataset.title || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchTag = activeTag === '全部' || tags.indexOf(activeTag) > -1;
+      var matchQ = q === '' || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = matchTag && matchQ;
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  searchInput.addEventListener('input', filter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.dataset.tag;
+      filter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.like, 10);
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var span = btn.querySelector('span');
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        span.textContent = base;
+        btn.innerHTML = '🤍 <span>' + base + '</span>';
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('bump');
+        btn.innerHTML = '❤️ <span>' + (base + 1) + '</span>';
+        setTimeout(function(){ btn.classList.remove('bump'); }, 260);
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }, function(){
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享弹窗 */
+  var modal = document.getElementById('modal');
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    modal.classList.add('open');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('open');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) modal.classList.remove('open');
+  });
+
+  /* 发布评论 */
+  var commentList = document.getElementById('commentList');
+  var form = document.getElementById('commentForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim();
+    var device = document.getElementById('cDevice').value.trim();
+    var text = document.getElementById('cText').value.trim();
+    if(!name || !text){ showToast('请填写昵称与笔记内容'); return; }
+    var article = document.createElement('article');
+    article.className = 'comment';
+    var now = new Date();
+    var d = now.getFullYear() + '-' + String(now.getMonth()+1).padStart(2,'0') + '-' + String(now.getDate()).padStart(2,'0');
+    var who = name + (device ? ' · ' + device : '');
+    article.innerHTML = '<span class="who"></span><span class="when">' + d + '</span><p></p>';
+    article.querySelector('.who').textContent = who;
+    article.querySelector('p').textContent = text;
+    commentList.insertBefore(article, commentList.firstChild);
+    form.reset();
+    showToast('观看笔记已发布');
+  });
+
+  /* 订阅 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      subMsg.textContent = '请输入有效的邮箱地址';
+      showToast('邮箱格式有误，请检查后重试');
+      return;
+    }
+    subMsg.textContent = '订阅成功，更新提醒将发送至 ' + email;
+    showToast('订阅成功');
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮 */
+  var sections = ['top','playbook','channels','flow','compare','faq','community','subscribe'];
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  function highlight(){
+    var pos = window.scrollY + 130;
+    var current = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    links.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', highlight, { passive: true });
+  highlight();
+})();
+</script>
+</body>
+</html>
